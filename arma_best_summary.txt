@@ -1,0 +1,30 @@
+Best ARMA by BIC: (p,q)=(0,0)
+
+                               SARIMAX Results                                
+==============================================================================
+Dep. Variable:         BTC_log_return   No. Observations:                 4179
+Model:                          ARIMA   Log Likelihood                8032.383
+Date:                Thu, 26 Feb 2026   AIC                         -16060.765
+Time:                        22:57:09   BIC                         -16048.090
+Sample:                    09-18-2014   HQIC                        -16056.282
+                         - 02-25-2026                                         
+Covariance Type:                  opg                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0012      0.001      2.135      0.033    9.78e-05       0.002
+sigma2         0.0013   1.07e-05    117.423      0.000       0.001       0.001
+===================================================================================
+Ljung-Box (L1) (Q):                   2.36   Jarque-Bera (JB):             24231.65
+Prob(Q):                              0.12   Prob(JB):                         0.00
+Heteroskedasticity (H):               0.45   Skew:                            -0.71
+Prob(H) (two-sided):                  0.00   Kurtosis:                        14.71
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
+
+Ljung-Box on residuals:
+LB(10) p-value = 0.025831
+LB(20) p-value = 0.062544
+LB(30) p-value = 0.049270

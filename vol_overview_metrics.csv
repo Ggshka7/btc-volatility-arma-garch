@@ -1,0 +1,6 @@
+Series,Sample,Annualization,AnnualizedVol
+BTC (full calendar),2014-09-01+,sqrt(365),0.6764121523608572
+BTC (full calendar),2014-09-01+,sqrt(252),0.5620374305408844
+BTC (intersection dates),intersection BTC/SP500/GOLD,sqrt(252),0.671375638533768
+S&P500 (intersection dates),intersection BTC/SP500/GOLD,sqrt(252),0.1780710031010561
+GOLD (intersection dates),intersection BTC/SP500/GOLD,sqrt(252),0.161000420518455
